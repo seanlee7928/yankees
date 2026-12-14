@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>양키즈 종강파티 · 2026 송년회</title>
+<meta name="claude:search" content="모임 송년회 안내 모바일 페이지. 일시와 장소, 참석자 명단, 회비 안내를 보고, 90년대 추억 퀴즈와 79년생 퀴즈, 퍼팅 게임, 2027년 운세와 게임 순위를 볼 수 있다. 야구장 사진 배경에 양 사진 배지, 네이비와 골드의 연말 이벤트 페이지.">
+<meta property="og:title" content="양키즈 종강파티 · 2026 송년회">
+<meta property="og:description" content="12월 18일(금) 18:30 펍마이마이 삼성점 · 90s 퀴즈 · 79 퀴즈 · 퍼팅 · 2027 운세">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 연말연시 송년회 — 신나고 화려하게
+   IDEA: 야구단 유니폼 스트라이프 + 밤 야구장 불꽃놀이
+   PICTURE: 조명 켜진 야구장, 야구모자 쓴 양 마스코트, 불꽃과 눈송이
+   COLOUR/TYPE: 야구단 네이비, 축포 레드, 골드, 아이스 블루 / Black Han Sans + Noto Sans KR + 픽셀 숫자
+   LAYOUT: 한 컬럼 모바일, 안내 카드 → 명단 → 게임 탭 */
+:root{color-scheme:dark;--bg:#0b2160;--deep:#06133a;--card:#123078;--pink:#ff3651;--cyan:#4fd8ff;--yel:#ffd23a;--ink:#fff;--mute:#c2d0f5;--line:rgba(255,255,255,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--bg) repeating-linear-gradient(90deg,transparent 0 22px,rgba(255,255,255,.045) 22px 24px);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+a{color:var(--cyan)}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+.band{padding:34px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid var(--cyan);background:transparent;color:var(--cyan);font:700 15px "Noto Sans KR",sans-serif;text-decoration:none;cursor:pointer}
+.btn.pink{background:var(--pink);border-color:var(--pink);color:#fff}.btn.yel{background:var(--yel);border-color:var(--yel);color:var(--deep)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sec-t{font-size:30px;margin-bottom:6px}.sec-s{color:var(--mute);margin:0 0 18px;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:40;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(2.5px 2.5px at 90px 120px,#fff,transparent),radial-gradient(1.6px 1.6px at 160px 60px,#fff,transparent),radial-gradient(2px 2px at 240px 170px,#fff,transparent),radial-gradient(1.4px 1.4px at 300px 20px,#fff,transparent);background-size:320px 220px;opacity:.55;animation:snow 14s linear infinite}
+@keyframes snow{to{background-position:60px 660px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:620px;display:flex;align-items:flex-end;background:linear-gradient(160deg,#0a2a6e,#06133a)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:saturate(1.25) contrast(1.08)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,19,58,.15) 0%,rgba(6,19,58,.5) 35%,rgba(8,24,72,.86) 68%,var(--bg) 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 8%,rgba(255,210,58,.28),transparent 70%),radial-gradient(40% 30% at 90% 20%,rgba(255,54,81,.25),transparent 70%)}
+.hero .wrap{position:relative;z-index:1;width:100%;text-align:center;padding-top:28px;padding-bottom:26px}
+.hero .kick{display:inline-block;font:700 12px/1 "Noto Sans KR";letter-spacing:.02em;color:var(--deep);background:var(--yel);padding:8px 14px;border-radius:999px;box-shadow:0 6px 24px rgba(255,210,58,.45)}
+.badge{position:relative;width:184px;height:184px;margin:22px auto 6px}
+.badge img{position:absolute;inset:26px;width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid var(--yel);box-shadow:0 12px 40px rgba(0,0,0,.55),0 0 0 8px rgba(11,33,96,.85);background:#dfe6f5}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:rot 22s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.badge .cap{position:absolute;left:50%;bottom:2px;transform:translateX(-50%);background:var(--pink);color:#fff;font:400 14px "Black Han Sans";padding:4px 12px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(255,54,81,.5)}
+.hero h1{font-size:clamp(48px,15vw,78px);margin:10px 0 2px;color:#fff;letter-spacing:-.01em;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.hero h1 span{display:block;font-size:.42em;color:var(--yel);letter-spacing:.02em;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.hero h1 em{font-style:normal;background:linear-gradient(180deg,#fff 30%,#ffd23a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.when{font-weight:900;font-size:17px;margin-top:8px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.when small{display:block;font-weight:500;color:#dfe6ff;font-size:14px}
+.stripe{height:10px;background:repeating-linear-gradient(90deg,#fff 0 6px,#0b2160 6px 18px);opacity:.9}
+.cd{max-width:560px;margin:0 auto;padding:0 18px;position:relative;z-index:2}
+.cdbox{margin-top:16px;background:rgba(6,19,58,.9);border:2px solid var(--yel);border-radius:16px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 0 24px rgba(255,210,58,.3)}
+.cdbox small{color:var(--mute);font-size:13px;display:block}
+.cdnum{font:400 15px/1.3 "Press Start 2P",monospace;color:var(--yel);white-space:nowrap;text-align:right}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:560px;margin:14px auto 0;padding:0 18px}
+.cta button{min-height:58px;border-radius:16px;font:400 18px "Black Han Sans";cursor:pointer;color:#fff;background:rgba(18,48,120,.92);border:1px solid var(--line)}
+.cta button.big{grid-column:1/-1;background:linear-gradient(90deg,#ff3651,#ff8a00);border:0;font-size:22px;min-height:62px;box-shadow:0 6px 0 #8f1022}
+.cta button.gold{background:linear-gradient(90deg,#ffd23a,#ffb300);color:var(--deep);border:0;box-shadow:0 5px 0 #8a5b00}
+</style>
+<div class="snow" aria-hidden="true"></div>
+<header class="hero">
+  <img class="bg" src="https://images.unsplash.com/photo-1762216454184-087a30eb2f7d?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="" onerror="this.remove()">
+  <div class="wrap">
+    <span class="kick">🎆 2026 FAREWELL · 2027 HAPPY NEW YEAR</span>
+    <div class="badge">
+      <svg viewBox="0 0 184 184" aria-hidden="true"><defs><path id="ring" d="M92,92 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+        <circle cx="92" cy="92" r="90" fill="rgba(6,19,58,.55)"/>
+        <text font-family="Black Han Sans,sans-serif" font-size="13" fill="#ffd23a" letter-spacing="2.2"><textPath href="#ring">YANGKEES ★ 2026 송년회 ★ 2027 YEAR OF THE SHEEP ★</textPath></text></svg>
+      <img src="https://images.unsplash.com/photo-1761284827510-01beac01990d?fm=jpg&q=70&w=500&h=500&auto=format&fit=crop&crop=faces,entropy" alt="양키즈 마스코트 양" onerror="this.style.visibility='hidden'">
+      <span class="cap">🐑 2027 정미년</span>
+    </div>
+    <h1><span>양키즈 종강파티</span><em>2026 송년회</em></h1>
+    <div class="when">12월 18일 (금) 오후 6:30 · 펍마이마이 삼성점<small>올 한 해 수고 많으셨습니다. 2027년 양의 해를 함께 열어요!</small></div>
+  </div>
+</header>
+<div class="stripe"></div>
+<div class="cd"><div class="cdbox"><div><small id="cdLabel">파티까지</small><b id="cdSub">12.18 (금) 18:30</b></div><div class="cdnum" id="cdNum">--:--:--</div></div></div>
+<div class="cta">
+  <button class="big" data-go="luck">🔮 2027 내 운세 열기</button>
+  <button data-go="q90">📼 90s 추억 퀴즈</button>
+  <button data-go="q79">🐑 79년생 퀴즈</button>
+  <button data-go="putt" style="grid-column:1/-1">⛳ 퍼팅 챌린지</button>
+  <button data-go="vote">🗳️ 투표하기</button>
+  <button data-go="rank" class="gold">🏆 게임 순위</button>
+</div>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:rgba(12,4,41,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:22px}
+.nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+.nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:700;font-size:15px;padding:10px 13px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+.score{width:100%;border-collapse:collapse}
+.score th,.score td{padding:12px 4px;border-bottom:1px dashed var(--line);text-align:left;vertical-align:top;font-size:15px}
+.score th{width:56px;color:var(--yel);font-weight:700;white-space:nowrap}
+.score tr:last-child th,.score tr:last-child td{border-bottom:0}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.acct{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:4px}
+.acct b{font-variant-numeric:tabular-nums}
+.grp{margin-top:14px}
+.grp h3{font-size:17px;color:var(--cyan);margin:0 0 8px}
+.grp h3 small{font:500 13px "Noto Sans KR";color:var(--mute);margin-left:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--deep);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px}
+.chips em{font-style:normal;font-size:12px;color:var(--yel);margin-left:4px;font-weight:500}
+</style>
+<nav class="nav"><div class="wrap"><a href="#info">모임 안내</a><a href="#people">참석자</a><a href="#play">게임 &amp; 운세</a><a href="#play" data-go="rank">🏆 순위</a></div></nav>
+
+<section class="band" id="info"><div class="wrap">
+  <h2 class="sec-t">모임 안내</h2>
+  <p class="sec-s">1층 통대관! 편하게 오세요.</p>
+  <div class="card">
+    <table class="score">
+      <tr><th>일시</th><td><b>2026년 12월 18일 (금) 오후 6:30~</b></td></tr>
+      <tr><th>장소</th><td><b>펍마이마이 삼성점</b> (1층 통대관)<br>서울 강남구 봉은사로84길 30</td></tr>
+      <tr><th>회비</th><td><b>120,000원</b></td></tr>
+    </table>
+    <div class="row">
+      <a class="btn yel" href="https://naver.me/xEXgF5c6">네이버 지도</a>
+      <a class="btn" href="https://map.kakao.com/link/search/%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%B4%89%EC%9D%80%EC%82%AC%EB%A1%9C84%EA%B8%B8%2030">카카오맵</a>
+      <button class="btn" data-copy="서울 강남구 봉은사로84길 30 펍마이마이 삼성점">주소 복사</button>
+    </div>
+    <h3 style="font-size:18px;margin:20px 0 6px">💵 양키즈 회비 &amp; 찬조</h3>
+    <div class="acct"><span>카카오뱅크 <b>3333-38-1637471</b><br><small style="color:var(--mute)">예금주 김현기</small></span><button class="btn" style="min-height:40px;flex:none" data-copy="3333-38-1637471">계좌 복사</button></div>
+  </div>
+</div></section>
+
+<section class="band" id="people" style="padding-top:0"><div class="wrap">
+  <h2 class="sec-t">참석자 명단</h2>
+  <p class="sec-s" id="pcount"></p>
+  <div class="card" id="roster"></div>
+</div></section>
+
+<style>
+#play{position:relative;background:linear-gradient(180deg,var(--bg) 0%,rgba(11,33,96,.82) 18%,rgba(11,33,96,.9) 80%,var(--bg) 100%),url("https://images.unsplash.com/photo-1609159423566-4c03bab18891?fm=jpg&q=60&w=1400&auto=format&fit=crop") center/cover fixed}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;background:var(--deep);border:1px solid var(--line);border-radius:16px;padding:5px;margin-bottom:16px}
+.tabs button{min-height:48px;border:0;border-radius:12px;background:transparent;color:var(--mute);font:700 14px "Noto Sans KR";cursor:pointer;padding:0 2px;line-height:1.2}
+.tabs button[aria-selected=true]{background:var(--pink);color:#fff}
+.pane{display:none}.pane.on{display:block}
+label.l{display:block;font-weight:700;font-size:14px;color:var(--yel);margin:0 0 6px}
+select,input[type=text],input[type=password]{width:100%;font:16px "Noto Sans KR";color:var(--ink);background:var(--deep);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;min-height:46px}
+.rule{background:var(--deep);border:1px dashed var(--line);border-radius:12px;padding:10px 12px;font-size:14px;color:var(--mute);margin:0 0 12px}
+.rule b{color:var(--ink)}
+.q{font-size:19px;font-weight:700;margin:6px 0 14px;line-height:1.45}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;min-height:50px;padding:10px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--deep);color:var(--ink);font:500 16px "Noto Sans KR";cursor:pointer}
+.opt.ok{border-color:#5ff59a;background:rgba(95,245,154,.16)}.opt.no{border-color:var(--pink);background:rgba(255,62,165,.16)}
+.bar{height:8px;background:var(--deep);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--yel));transition:width .1s linear}
+.meta{display:flex;justify-content:space-between;color:var(--mute);font-size:14px;gap:8px}
+.exp{margin:12px 0 0;color:var(--mute);font-size:15px;min-height:1.5em}
+.res{text-align:center;padding:10px 0}
+.res .big{font:400 30px/1.2 "Black Han Sans";color:var(--yel);margin:8px 0}
+.lbt{font-size:20px;margin-top:22px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.lbt small{font:500 12px "Noto Sans KR";color:var(--mute)}
+.lb{list-style:none;margin:10px 0 0;padding:0;counter-reset:r}
+.lb li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 6px;border-bottom:1px dashed var(--line);counter-increment:r}
+.lb li::before{content:counter(r);font:16px "Black Han Sans";color:var(--yel);width:24px;flex:none}
+.lb li span{flex:1;font-weight:700}
+.lb li small{color:var(--mute);font-size:13px;white-space:nowrap}
+.lb li b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.lb li.top{background:rgba(255,225,77,.13);border-radius:12px}
+.lb li.top span::after{content:" 1등";font:13px "Black Han Sans";color:var(--deep);background:var(--yel);border-radius:999px;padding:2px 8px;margin-left:6px}
+.lb .empty{color:var(--mute)}.lb .empty::before{content:""}
+.other{margin-top:8px}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{display:grid;grid-template-columns:1fr auto auto;gap:6px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.pubs li b{display:block}.pubs li small{color:var(--mute);font-size:12px}
+.pubs button{min-height:40px;padding:0 12px;font-size:13px}
+.gate{text-align:center;padding:22px 8px}
+.gnum{font:400 18px/1.4 "Press Start 2P",monospace;color:var(--yel);margin:10px 0}
+.gated.locked .gbody{display:none}.gated:not(.locked) .gate{display:none}
+</style>
+<section class="band" id="play"><div class="wrap">
+  <h2 class="sec-t">게임 &amp; 운세</h2>
+  <p class="sec-s">각자 폰으로 참여! 순위는 모두의 폰에 함께 보여요.</p>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-t="luck">🔮 운세</button>
+    <button role="tab" aria-selected="false" data-t="q90">📼 90s 퀴즈</button>
+    <button role="tab" aria-selected="false" data-t="q79">🐑 79 퀴즈</button>
+    <button role="tab" aria-selected="false" data-t="putt">⛳ 퍼팅</button>
+    <button role="tab" aria-selected="false" data-t="vote">🗳️ 투표</button>
+    <button role="tab" aria-selected="false" data-t="rank">🏆 순위</button>
+  </div>
+
+<style>
+.stars{font-size:26px;letter-spacing:4px;color:var(--yel)}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 4px}
+.fgrid div{background:var(--deep);border:1px solid var(--line);border-radius:12px;padding:10px 6px;word-break:keep-all}
+.fgrid small{display:block;color:var(--mute);font-size:13px}.fgrid b{font-size:15px}
+.flist{list-style:none;margin:12px 0 0;padding:0;text-align:left}
+.flist li{display:grid;grid-template-columns:72px 1fr;gap:10px;padding:10px 4px;border-bottom:1px dashed var(--line);font-size:15px}
+.flist li b{color:var(--cyan)}
+.yang{background:linear-gradient(90deg,rgba(255,62,165,.25),rgba(255,225,77,.2));border:2px solid var(--pink);border-radius:14px;padding:10px 12px;margin-top:10px;font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+</style>
+  <div class="pane card on" id="p-luck">
+    <div class="two">
+      <div><label class="l" for="lName">내 이름</label><select id="lName" class="psel"></select></div>
+      <div><label class="l" for="lYear">태어난 해</label><select id="lYear"><option value="1978">78년생 말띠</option><option value="1979" selected>79년생 양띠</option><option value="1980">80년생 원숭이띠</option></select></div>
+    </div>
+    <input type="text" id="lOther" class="other" maxlength="10" placeholder="이름 입력" hidden>
+    <button class="btn pink" id="lGo" style="width:100%;margin-top:12px">🔮 2027년 운세 열기</button>
+    <p style="margin:8px 0 0;font-size:13px;color:var(--mute)">78년생 말띠 · 79년생 양띠 · 80년생 원숭이띠</p>
+    <div class="res" id="luckOut"></div>
+  </div>
+
+  <div class="pane card" id="p-q90"></div>
+  <div class="pane card" id="p-q79"></div>
+
+<style>
+.green{position:relative;background:radial-gradient(ellipse at 50% 40%,#3ec06a,#1c6e3c 70%);border-radius:18px;height:220px;overflow:hidden;border:1px solid var(--line)}
+.green svg{position:absolute;inset:0;width:100%;height:100%}
+.gauge{position:relative;height:26px;border-radius:13px;background:linear-gradient(90deg,#2b6e47,#ffe14d 50%,#ff3ea5);margin:14px 0 6px;overflow:hidden}
+.gauge .zone{position:absolute;top:0;bottom:0;background:rgba(255,255,255,.55);border-left:2px solid #fff;border-right:2px solid #fff}
+.gauge .nd{position:absolute;top:-2px;bottom:-2px;width:5px;background:#0c0429;border-radius:3px;left:0}
+.pres{font:400 22px "Black Han Sans";color:var(--yel);text-align:center;min-height:30px;margin:8px 0}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.shots div{background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:6px;text-align:center;font-size:13px;color:var(--mute)}
+.shots b{display:block;color:var(--ink);font-size:16px}
+</style>
+  <div class="pane card gated locked" id="p-putt"><div class="gate"><div style="font-size:46px">🔒</div><h3 style="font-size:22px;margin:6px 0">12월 18일 (금) 오후 7:30 오픈!</h3><div class="gnum">--:--:--</div><p style="margin:0;color:var(--mute);font-size:14px">게임과 투표는 파티 당일 7시 30분에 열려요.<br>그 전엔 🔮 2027 운세를 먼저 열어보세요!</p></div><div class="gbody">
+    <p class="rule">1인 <b>3구</b>, 1회 도전! 움직이는 바늘을 하얀 구역에 멈추세요. 홀인 <b>1,000점</b>, 그 외엔 가까울수록 높은 점수(최대 600점). 3구 합계로 순위!</p>
+    <label class="l" for="pName">플레이어</label>
+    <select id="pName" class="psel"></select>
+    <input type="text" id="pOther" class="other" maxlength="10" placeholder="이름 입력" hidden>
+    <div class="green" style="margin-top:12px"><svg viewBox="0 0 300 220" preserveAspectRatio="none" aria-hidden="true">
+      <ellipse cx="150" cy="60" rx="9" ry="4" fill="#0c0429"/><rect x="149" y="12" width="2" height="48" fill="#fff"/><path d="M151 13 L178 20 L151 28Z" fill="#ff3ea5"/>
+      <circle id="gBall" cx="150" cy="198" r="6" fill="#fff" stroke="#bbb"/>
+    </svg></div>
+    <div class="gauge"><div class="zone" id="zone"></div><div class="nd" id="nd"></div></div>
+    <div class="meta"><span>약하게</span><span id="wind">바람 0</span><span>세게</span></div>
+    <div class="pres" id="pRes"></div>
+    <div class="shots" id="shots"></div>
+    <button class="btn pink" id="pGo" style="width:100%">퍼팅!</button>
+    <h3 class="lbt">퍼팅 순위 <small class="sync"></small></h3>
+    <ol class="lb" id="lb-putt"></ol>
+  </div></div>
+
+<style>
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.seg button{min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--deep);color:var(--mute);font:700 14px "Noto Sans KR";cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--yel);color:var(--deep);border-color:var(--yel)}
+.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:6px;align-items:end;margin:6px 0 10px}
+.podium div{background:var(--deep);border:1px solid var(--line);border-radius:14px 14px 4px 4px;text-align:center;padding:10px 4px;word-break:keep-all}
+.podium div b{display:block;font:400 18px "Black Han Sans"}
+.podium div small{color:var(--mute);font-size:12px}
+.podium .p1{border-color:var(--yel);background:linear-gradient(180deg,rgba(255,210,58,.3),var(--deep));padding-top:18px}
+.podium .p2{border-color:#c9d3e8}.podium .p3{border-color:#d08a4e}
+.podium i{font-style:normal;font-size:24px;display:block}
+</style>
+<style>
+.vseg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.vseg button{min-height:56px;border-radius:12px;border:1.5px solid var(--line);background:var(--deep);color:var(--mute);font:700 13px/1.25 "Noto Sans KR";cursor:pointer;padding:4px}
+.vseg button[aria-pressed=true]{background:var(--pink);color:#fff;border-color:var(--pink)}
+.cands{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.cands button{min-height:42px;padding:0 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--deep);color:var(--ink);font:700 14px "Noto Sans KR";cursor:pointer}
+.cands button.sel{background:var(--yel);color:var(--deep);border-color:var(--yel)}
+.cands h4{width:100%;margin:8px 0 0;font-size:13px;color:var(--cyan)}
+.vstat{margin:12px 0 0;font-size:14px;color:var(--mute)}
+.win{display:flex;align-items:center;gap:12px;background:linear-gradient(90deg,rgba(255,210,58,.25),rgba(255,54,81,.15));border:2px solid var(--yel);border-radius:16px;padding:12px 14px;margin:8px 0;animation:pop .5s ease-out both}
+.win i{font-style:normal;font-size:30px}.win b{font:400 22px "Black Han Sans";flex:1}.win small{color:var(--yel);font-weight:700}
+@keyframes pop{from{transform:scale(.7);opacity:0}}
+</style>
+  <div class="pane card gated locked" id="p-vote"><div class="gate"><div style="font-size:46px">🔒</div><h3 style="font-size:22px;margin:6px 0">12월 18일 (금) 오후 7:30 오픈!</h3><div class="gnum">--:--:--</div><p style="margin:0;color:var(--mute);font-size:14px">게임과 투표는 파티 당일 7시 30분에 열려요.<br>그 전엔 🔮 2027 운세를 먼저 열어보세요!</p></div><div class="gbody">
+    <div class="vseg" id="vseg"><button aria-pressed="true" data-v="star">⭐ 빛낸 친구<br>TOP 3</button><button aria-pressed="false" data-v="bdm">🤵 베스트<br>드레서 남</button><button aria-pressed="false" data-v="bdf">👗 베스트<br>드레서 여</button></div>
+    <p class="rule" id="vRule"></p>
+    <div id="vBox">
+      <label class="l" for="vName">투표하는 나는?</label>
+      <select id="vName" class="psel"></select>
+      <input type="text" id="vOther" class="other" maxlength="10" placeholder="이름 입력" hidden>
+      <div class="cands" id="cands"></div>
+      <button class="btn pink" id="vGo" style="width:100%;margin-top:14px" disabled>🗳️ 투표하기</button>
+    </div>
+    <p class="vstat" id="vStat"></p>
+    <div id="vRes"></div>
+    <div class="two" style="margin-top:14px"><button class="btn yel" id="vPub">📢 결과 공개 (진행자)</button><button class="btn" id="vHide">공개 취소</button></div>
+    <p style="margin:6px 0 0;font-size:12px;color:var(--mute)">결과 공개는 맨 아래 진행자 메뉴에 PIN을 입력한 뒤 눌러주세요.</p>
+  </div></div>
+
+  <div class="pane card" id="p-rank">
+    <div class="seg" id="seg"><button aria-pressed="true" data-g="q90">90s 퀴즈</button><button aria-pressed="false" data-g="q79">79 퀴즈</button><button aria-pressed="false" data-g="putt">퍼팅</button><button aria-pressed="false" data-g="all">종합</button></div>
+    <p class="rule" id="rankRule"></p>
+    <div class="podium" id="podium"></div>
+    <h3 class="lbt"><span id="rankTitle">순위</span> <small id="rankPub"></small></h3>
+    <ol class="lb" id="lb-rank"></ol>
+    <div class="two" style="margin-top:14px"><button class="btn yel" id="gPub">📢 순위 공개 (진행자)</button><button class="btn" id="gHide">공개 취소</button></div>
+    <p style="margin:6px 0 0;font-size:12px;color:var(--mute)">맨 아래 진행자 메뉴에 PIN을 입력한 뒤, 공개할 게임(90s·79·퍼팅·종합)을 골라 눌러주세요.</p>
+  </div>
+
+  <details style="margin-top:16px"><summary style="cursor:pointer;font-weight:700;color:var(--yel);min-height:44px;display:flex;align-items:center">진행자 메뉴 · 기록 초기화</summary>
+    <label class="l" for="pin">진행자 PIN</label>
+    <input type="password" id="pin" inputmode="numeric" autocomplete="off" placeholder="진행자만 입력">
+    <h3 style="font-size:18px;margin:16px 0 4px">📢 결과 공개 패널</h3>
+    <p style="margin:0 0 8px;font-size:13px;color:var(--mute)">항목마다 따로 공개 · 취소할 수 있어요. 공개하면 모든 사람 폰에 10초 안에 떠요.</p>
+    <ul class="pubs" id="pubPanel"></ul>
+    <button class="btn yel" id="preview" style="width:100%;margin-top:10px">🔓 진행자 미리 테스트 (7:30 전 열기)</button>
+    <div class="two" style="margin-top:10px"><button class="btn" data-reset="q90">90s 퀴즈 삭제</button><button class="btn" data-reset="q79">79 퀴즈 삭제</button></div>
+    <button class="btn" data-reset="putt" style="width:100%;margin-top:8px">퍼팅 기록 삭제</button>
+    <div class="two" style="margin-top:8px"><button class="btn" data-reset="star">빛낸 친구 투표 삭제</button><button class="btn" data-reset="bd">베스트 드레서 투표 삭제</button></div>
+    <p style="margin:8px 0 0;font-size:13px;color:var(--mute)">베스트 드레서 남/여 구분은 구글 시트 ‘참가자’ 탭의 성별 칸(남/여)으로 정해져요.</p>
+  </details>
+</div></section>
+
+<footer style="text-align:center;padding:26px 18px 40px;color:var(--mute);font-size:14px;background:var(--deep)">양키즈 · 2027년에도 함께 가요! 🐑<br><small style="font-size:12px;opacity:.7">Photos: Malia Moore · Lyle Hastie · Elijah Pilchard / Unsplash</small></footer>
+<div id="toast" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--yel);color:var(--deep);font-weight:700;padding:10px 18px;border-radius:999px;opacity:0;transition:opacity .25s;z-index:30;pointer-events:none;max-width:90vw;text-align:center"></div>
+
+<script>
+/* ★ 구글 시트 저장소 주소: Apps Script 웹 앱 URL을 따옴표 안에 붙여넣으세요 ★ */
+const API="";
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const K="yk26-";
+const load=(k,d)=>{try{const v=localStorage.getItem(K+k);return v?JSON.parse(v):d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(K+k,JSON.stringify(v))}catch(e){}};
+const toast=m=>{const t=$("#toast");t.textContent=m;t.style.opacity=1;clearTimeout(toast.t);toast.t=setTimeout(()=>t.style.opacity=0,2200)};
+const confirm2=(b,label,fn)=>{if(b.dataset.c){delete b.dataset.c;b.textContent=label;fn()}else{b.dataset.c=1;b.textContent="한 번 더 누르면 실행";setTimeout(()=>{if(b.dataset.c){delete b.dataset.c;b.textContent=label}},2500)}};
+const rnd=n=>{try{const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]%n}catch(e){return Math.floor(Math.random()*n)}};
+const hs=s=>{let h=2027;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h};
+const REMOTE=/^https:\/\/script\.google\.com\//.test(API);
+
+/* ===== 참석자 ===== */
+const GROUPS=[["1-30기",["신준화","유진석"]],["31-40기",["이승언","문정","은자","서암","기선 웰치스","최수영","철환"]],["41-44기",["김정훈","김진우","설지욱","RJKT","임완","한건욱","정호정","이재호"]],["45기",["유재현","임우영","오정은"],"머슴123"],["46기",["권현양","이건희","김민서","김승범","채요한"]],["47기",["동훈","선미","현종","형순","조정뱅이"]],["48기",["2주호","최준호","김봉기"]],["49기",["엄수용","임재룡","서정수"]],["50기",["정병찬","양혜영","김양수","송종현"]]];
+const NOTE={};
+const ALL=GROUPS.flatMap(g=>g[1]);
+$("#pcount").textContent=`현재 ${ALL.length}명 참석 예정 (기수별)`;
+$("#roster").innerHTML=GROUPS.map(([g,ns,tag])=>`<div class="grp"><h3>${g}${tag?`<small>${tag}</small>`:""}</h3><div class="chips">${ns.map(n=>`<span>${esc(n)}${NOTE[n]?`<em>${NOTE[n]}</em>`:""}</span>`).join("")}</div></div>`).join("").replace('<div class="grp">','<div class="grp" style="margin-top:0">');
+const popts='<option value="">이름 선택</option>'+GROUPS.map(([g,ns])=>`<optgroup label="${g}">${ns.map(n=>`<option>${esc(n)}</option>`).join("")}</optgroup>`).join("")+'<option value="__other">명단에 없어요 (직접 입력)</option>';
+$$(".psel").forEach(s=>s.innerHTML=popts);
+const bindOther=(sel,inp)=>{$(sel).addEventListener("change",()=>{$(inp).hidden=$(sel).value!=="__other";if(!$(inp).hidden)$(inp).focus()})};
+const pickName=(sel,inp)=>{const v=$(sel).value;if(v==="__other")return $(inp).value.trim().slice(0,10);return v};
+
+$$("[data-copy]").forEach(b=>b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);toast("복사했어요")}catch(e){toast("길게 눌러 복사해 주세요")}}));
+
+/* ===== 카운트다운 ===== */
+const START=Date.parse("2026-12-18T18:30:00+09:00"),END=Date.parse("2026-12-19T01:00:00+09:00");
+const fmt=d=>{const D=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4),s=Math.floor(d%6e4/1e3);const t=[h,m,s].map(x=>String(x).padStart(2,"0")).join(":");return D>0?`D-${D}<br>${t}`:t};
+const tick=()=>{const n=Date.now();
+  if(n<START){$("#cdNum").innerHTML=fmt(START-n);$("#cdLabel").textContent="파티까지"}
+  else if(n<END){$("#cdNum").textContent="PLAY ▶";$("#cdLabel").textContent="지금";$("#cdSub").textContent="파티 진행 중!"}
+  else{$("#cdNum").textContent="THE END";$("#cdLabel").textContent="종강파티 종료";$("#cdSub").textContent="함께해서 즐거웠습니다"}};
+const gateTick=()=>{const open=Date.now()>=OPEN||preview;$$(".gated").forEach(p=>p.classList.toggle("locked",!open));
+  if(!open){const t=fmt(OPEN-Date.now());$$(".gnum").forEach(x=>x.innerHTML=t)}};
+tick();setInterval(()=>{tick();gateTick()},1000);
+
+/* ===== 저장소 (구글 시트 공용 / 미연결 시 이 폰) ===== */
+const GAMES=["q90","q79","putt"];
+const VOTES=["star","bdm","bdf"];
+const OPEN=Date.parse("2026-12-18T19:30:00+09:00");
+let preview=false;
+const isOpen=()=>Date.now()>=OPEN||preview;
+const tally=V=>{const c={};Object.values(V).forEach(ps=>(ps||[]).forEach(n=>c[n]=(c[n]||0)+1));return Object.entries(c).map(([n,k])=>({n,c:k})).sort((a,b)=>b.c-a.c||a.n.localeCompare(b.n,"ko"))};
+const totalOf=B=>{const m={};for(const g of GAMES)for(const r of B[g]||[]){m[r.n]=m[r.n]||{n:r.n,s:0,c:0};m[r.n].s+=Number(r.s)||0;m[r.n].c++}
+  return Object.values(m).map(r=>({...r,d:`${r.c}/3 게임 참여`})).sort((a,b)=>b.s-a.s||b.c-a.c)};
+const LPIN="0000";
+const store={
+  async state(){if(!REMOTE){const B=load("boards",{q90:[],q79:[],putt:[]}),V=load("votes",{star:{},bdm:{},bdf:{}}),P=load("pubs",{}),votes={},boards={},players={};
+      for(const v of VOTES)votes[v]={voters:Object.keys(V[v]),res:P[v]?tally(V[v]):null};
+      for(const g of GAMES){players[g]=B[g].map(r=>r.n);boards[g]=P[g]?B[g]:[]}
+      return {ok:true,boards,players,total:P.all?totalOf(B):null,pubs:P,votes,genders:load("genders",{})}}
+    const r=await fetch(API+"?a=state&t="+Date.now()).then(x=>x.json());if(!r.ok)throw r;return r},
+  async post(d){
+    if(!REMOTE){const B=load("boards",{q90:[],q79:[],putt:[]}),pinOk=d.pin===LPIN;
+      if((d.a==="score"||d.a==="vote")&&Date.now()<OPEN&&!pinOk)return {ok:false,err:"closed"};
+      if(d.a==="score"){if(B[d.game].some(r=>r.n===d.name))return {ok:false,err:"dup"};B[d.game].push({n:d.name,s:d.score,d:d.detail,t:d.time||0});save("boards",B);return {ok:true}}
+      if(d.a==="vote"){const V=load("votes",{star:{},bdm:{},bdf:{}});if(V[d.v][d.voter])return {ok:false,err:"dup"};V[d.v][d.voter]=d.picks;save("votes",V);return {ok:true}}
+      if(!pinOk)return {ok:false,err:"pin"};
+      if(d.a==="check")return {ok:true};
+      if(d.a==="publish"){const P=load("pubs",{});P[d.v]=!!d.on;save("pubs",P);return {ok:true}}
+      if(d.a==="reset"){const P=load("pubs",{});if(d.game==="star"||d.game==="bd"){const V=load("votes",{star:{},bdm:{},bdf:{}});(d.game==="bd"?["bdm","bdf"]:["star"]).forEach(k=>{V[k]={};P[k]=false});save("votes",V)}else{B[d.game]=[];P[d.game]=false;P.all=false;save("boards",B)}save("pubs",P);return {ok:true}}}
+    return fetch(API,{method:"POST",body:JSON.stringify(d)}).then(x=>x.json())}
+};
+let boards={q90:[],q79:[],putt:[]},players={q90:[],q79:[],putt:[]},total=null,pubs={};
+const sorted=g=>[...(boards[g]||[])].sort((a,b)=>b.s-a.s||(a.t||0)-(b.t||0));
+const RG={q90:"90s 추억 퀴즈",q79:"79년생 퀴즈",putt:"퍼팅 챌린지",all:"종합 (세 게임 점수 합계)"};
+const RR={q90:"정답 1개 100점 + 스피드 보너스(최대 100점). 동점이면 총 소요시간이 짧은 순.",q79:"정답 1개 100점 + 스피드 보너스(최대 100점). 동점이면 총 소요시간이 짧은 순.",putt:"3구 합계 점수. 동점이면 홀에 가장 가까이 붙인 사람이 위.",all:"90s 퀴즈 + 79 퀴즈 + 퍼팅 점수를 모두 더한 종합 MVP 순위."};
+let rankG="q90";
+const cnt=g=>g==="all"?new Set(GAMES.flatMap(x=>players[x]||[])).size:(players[g]||[]).length;
+const lockMsg=g=>`<li class="empty">🔒 결과는 진행자가 공개해요 · 현재 ${cnt(g)}명 참여</li>`;
+const renderRank=()=>{
+  $$("#seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.g===rankG));
+  $("#rankRule").textContent=RR[rankG];$("#rankTitle").textContent=RG[rankG]+" 순위";
+  const open=!!pubs[rankG];
+  $("#rankPub").textContent=open?"📢 공개 중":"🔒 비공개";
+  if(!open){$("#podium").innerHTML=[1,0,2].map(k=>`<div class="${["p1","p2","p3"][k]}"><i>${["🥇","🥈","🥉"][k]}</i><b>?</b><small>공개 전</small></div>`).join("");$("#lb-rank").innerHTML=lockMsg(rankG);return}
+  const rows=rankG==="all"?(total||[]):sorted(rankG);
+  $("#podium").innerHTML=[1,0,2].map(k=>{const r=rows[k];const cls=["p1","p2","p3"][k];const md=["🥇","🥈","🥉"][k];return r?`<div class="${cls}"><i>${md}</i><b>${esc(r.n)}</b><small>${Number(r.s).toLocaleString()}점</small></div>`:`<div class="${cls}"><i>${md}</i><b>-</b><small>도전자 없음</small></div>`}).join("");
+  $("#lb-rank").innerHTML=rows.length?rows.map(r=>`<li class="${r.s===rows[0].s?"top":""}"><span>${esc(r.n)}</span><small>${esc(r.d||"")}</small><b>${Number(r.s).toLocaleString()}점</b></li>`).join(""):'<li class="empty">아직 기록이 없어요</li>'};
+$$("#seg button").forEach(b=>b.onclick=()=>{rankG=b.dataset.g;renderRank()});
+const renderBoard=g=>{const el=$("#lb-"+g);if(!el)return;
+  if(!pubs[g]){el.innerHTML=lockMsg(g);return}
+  const rows=sorted(g);
+  el.innerHTML=rows.length?rows.slice(0,40).map(r=>`<li class="${r.s===rows[0].s?"top":""}"><span>${esc(r.n)}</span><small>${esc(r.d||"")}</small><b>${Number(r.s).toLocaleString()}점</b></li>`).join(""):'<li class="empty">아직 기록이 없어요</li>'};
+const refresh=async()=>{try{const r=await store.state();
+  boards=Object.assign({q90:[],q79:[],putt:[]},r.boards||{});players=Object.assign({q90:[],q79:[],putt:[]},r.players||{});total=r.total||null;pubs=r.pubs||{};
+  GAMES.forEach(renderBoard);renderRank();
+  vstate=r.votes||vstate;genders=r.genders||genders;renderVote();renderPubPanel();
+  $$(".sync").forEach(e=>e.textContent=REMOTE?"☁️ 실시간":"⚠️ 이 폰에만 저장")}catch(e){$$(".sync").forEach(x=>x.textContent="⚠️ 연결 재시도 중")}};
+const submit=async(game,name,score,detail,time)=>{
+  const r=await store.post({a:"score",game,name,score,detail,time,pin:preview?$("#pin").value:""}).catch(()=>({ok:false}));
+  if(!r.ok)toast(r.err==="dup"?`${name}님은 이미 기록이 있어요 (1인 1회)`:r.err==="closed"?"게임은 12월 18일 오후 7:30에 열려요":"기록 저장 실패! 진행자에게 알려주세요");
+  else toast("기록 완료! 결과 공개를 기다려 주세요");await refresh();return r.ok};
+const played=(game,name)=>(players[game]||[]).includes(name);
+const rankText=(g,n)=>pubs[g]?`현재 ${sorted(g).findIndex(r=>r.n===n)+1}위`:"결과는 진행자가 공개해요";
+
+/* ===== 탭 ===== */
+const openTab=t=>{$$(".tabs button").forEach(x=>x.setAttribute("aria-selected",x.dataset.t===t));$$(".pane").forEach(p=>p.classList.toggle("on",p.id==="p-"+t));refresh()};
+$$(".tabs button").forEach(b=>b.onclick=()=>openTab(b.dataset.t));
+$$("[data-go]").forEach(b=>b.onclick=()=>{openTab(b.dataset.go);$("#play").scrollIntoView({behavior:"smooth"})});
+
+/* ===== 2027 운세 ===== */
+const ZOD=["원숭이","닭","개","돼지","쥐","소","호랑이","토끼","용","뱀","말","양"];
+const ZE={"쥐":"🐭","소":"🐮","호랑이":"🐯","토끼":"🐰","용":"🐲","뱀":"🐍","말":"🐴","양":"🐑","원숭이":"🐵","닭":"🐔","개":"🐶","돼지":"🐷"};
+const ZTXT={"쥐":"작은 기회를 놓치지 않는 눈썰미가 빛나는 해. 상반기에 뿌린 씨앗이 가을에 열매를 맺어요.","소":"묵묵히 해온 일이 인정받는 해. 서두르지 않아도 결과가 먼저 찾아옵니다.","호랑이":"새로운 도전에 힘이 실리는 해. 망설였던 계획은 봄에 시작하세요.","토끼":"사람 복이 넘치는 해. 모임과 인연에서 뜻밖의 기회가 생겨요.","용":"스케일 큰 일이 술술 풀리는 해. 다만 건강 관리는 꼼꼼하게!","뱀":"지혜와 촉이 살아나는 해. 숫자와 계약에 강해집니다.","말":"바쁘지만 그만큼 보람 있는 해. 이동과 출장에 행운이 따라요.","양":"2027 정미년은 바로 양의 해! 내 해를 맞아 운이 크게 열립니다. 좋은 사람과 좋은 일이 함께 와요.","원숭이":"재치와 아이디어가 돈이 되는 해. 부업·투자 감각이 살아나요.","닭":"꼼꼼함이 빛나는 해. 미뤄둔 정리를 하면 재물이 모입니다.","개":"의리가 복으로 돌아오는 해. 오래된 인연이 귀인이 되어요.","돼지":"먹을 복, 돈 복이 두둑한 해. 베푼 만큼 더 크게 돌아옵니다."};
+const TOTAL=["상반기엔 다지고 하반기에 크게 웃는 해","귀인이 먼저 손 내미는 해","새 출발이 순조로운 해","작은 성공이 쌓여 큰 성과가 되는 해","오래 기다린 소식이 도착하는 해","건강과 여유를 함께 챙기는 해","도전하면 반드시 길이 열리는 해","가족과 웃을 일이 많은 해"];
+const MONEY=["봄에 들어오는 목돈 운","투자보다 저축이 이기는 해","부수입이 쏠쏠한 해","지갑이 두꺼워지는 하반기","큰 지출 뒤 더 큰 수입","찬조금이 복이 되어 돌아와요"];
+const HEALTH=["주 3회 걷기면 충분해요","간 건강 챙기기, 송년회는 적당히!","허리·어깨 스트레칭 필수","수면이 보약인 해","골프 비거리가 늘어날 체력운","정기검진이 행운을 지켜줘요"];
+const WORK=["승진·이직 운 상승","프로젝트 대박 조짐","사업 확장에 좋은 타이밍","새 파트너와 손잡는 해","실력이 인정받는 해","후배 복이 터지는 해"];
+const LOVE=["가족과 여행 운","배우자·연인과 사이 좋아짐","자녀 기쁜 소식","오랜 친구와 재회","새 인연이 들어오는 해","양키즈 동기들이 귀인"];
+const COLOR=["레드","네이비","골드","그린","화이트","퍼플","오렌지","스카이블루"];
+const MONTH=["3월","4월","5월","6월","9월","10월","11월"];
+const WORD=["욕심내지 말고 꾸준히!","웃는 얼굴에 복이 온다","건강이 최고의 재테크","좋은 사람 곁에 좋은 운","작게 시작해서 크게 키우자","올해의 인맥이 내년의 재산"];
+
+bindOther("#lName","#lOther");
+$("#lGo").onclick=()=>{const n=pickName("#lName","#lOther"),y=+$("#lYear").value;
+  if(!n){toast("이름을 골라주세요");return}if(!y){toast("태어난 해를 골라주세요");return}
+  const z=ZOD[y%12],h=hs(n+y),st=3+h%3;
+  $("#luckOut").innerHTML=`<div style="font-size:52px;margin-top:6px">${ZE[z]}</div><p style="margin:0;color:var(--mute)">${y}년생 ${z}띠</p><div class="big">${esc(n)}님의 2027년</div><div class="stars">${"★".repeat(st)}${"☆".repeat(5-st)}</div>
+  <p style="font-weight:700;margin:8px 0 0">“${TOTAL[h%TOTAL.length]}”</p><p style="margin:6px 0 0;color:var(--mute);font-size:15px">${ZTXT[z]}</p>
+  ${z==="양"?`<div class="yang">🐑 ${y===1979?"79년생 동기 여러분! ":""}2027년 정미년(붉은 양의 해)은 ‘내 해’! 올해의 주인공은 바로 나!</div>`:""}
+  <ul class="flist"><li><b>재물운</b><span>${MONEY[(h>>>3)%MONEY.length]}</span></li><li><b>직장·사업</b><span>${WORK[(h>>>5)%WORK.length]}</span></li><li><b>건강운</b><span>${HEALTH[(h>>>7)%HEALTH.length]}</span></li><li><b>가정·인연</b><span>${LOVE[(h>>>9)%LOVE.length]}</span></li></ul>
+  <div class="fgrid"><div><small>행운의 숫자</small><b>${1+(h>>>11)%9}, ${10+(h>>>13)%35}</b></div><div><small>행운의 색</small><b>${COLOR[(h>>>15)%COLOR.length]}</b></div><div><small>행운의 달</small><b>${MONTH[(h>>>17)%MONTH.length]}</b></div></div>
+  <p style="margin:12px 0 0;font-weight:700;color:var(--cyan)">💬 ${WORD[(h>>>19)%WORD.length]}</p>`};
+
+/* ===== 퀴즈 공통 (스피드 점수) ===== */
+const QZ={
+ q90:{title:"90s 추억 퀴즈",lead:"그때 그 노래, 그 드라마, 그 스타! 세기말 감성 10문제.",Q:[
+  ["1996년 데뷔, ‘캔디’ ‘전사의 후예’를 부른 1세대 아이돌은?",["H.O.T.","젝스키스","신화","god"],0,"H.O.T.의 ‘캔디’는 지금도 노래방 필수곡!"],
+  ["겨울 노래 ‘커플’로 사랑받은 노란 풍선의 그룹은?",["H.O.T.","젝스키스","터보","쿨"],1,"노란 풍선 = 젝스키스!"],
+  ["1998년 ‘블루레인’으로 데뷔한 걸그룹은?",["S.E.S.","베이비복스","핑클","쥬얼리"],2,"이효리·옥주현·성유리·이진의 핑클!"],
+  ["‘짜장면이 싫다고 하셨어~’ 1999년 데뷔곡 ‘어머님께’의 그룹은?",["신화","god","클릭비","플라이 투 더 스카이"],1,"국민 그룹 god의 데뷔 시절!"],
+  ["1998년 ‘To Heaven’으로 데뷔, 얼굴 없는 가수로 화제가 된 발라드 가수는?",["김범수","박효신","조성모","성시경"],2,"뮤직비디오로 먼저 뜬 조성모!"],
+  ["1999년 드라마 ‘청춘의 덫’에서 “부숴버릴 거야”를 남긴 배우는?",["심은하","김희선","고소영","최진실"],0,"심은하의 명대사였죠."],
+  ["1997년 ‘별은 내 가슴에’로 신드롬을 일으킨 남자 배우는?",["차인표","안재욱","이병헌","배용준"],1,"강민 역의 안재욱, ‘포에버’까지 히트!"],
+  ["‘미달이’가 등장한 1998~2000년 SBS 국민 시트콤은?",["남자 셋 여자 셋","순풍산부인과","웬만해선 그들을 막을 수 없다","논스톱"],1,"오지명 원장님, 박영규, 미달이!"],
+  ["1999년 개봉, 한석규·최민식 주연의 한국형 블록버스터는?",["쉬리","접속","8월의 크리스마스","공동경비구역 JSA"],0,"‘쉬리’로 한국 영화 흥행 기록이 새로 쓰였어요."],
+  ["삐삐 숫자 ‘8282’의 뜻은?",["사랑해","보고 싶어","빨리빨리","잘 자"],2,"8282 = 빨리빨리! 1004는 천사, 486은 사랑해."]]},
+ q79:{title:"79년생 퀴즈",lead:"79년생이라면 다 맞힌다! 79 동기 인증 10문제.",Q:[
+  ["1979년은 육십갑자로 무슨 해일까?",["무오년(말띠)","기미년(양띠)","경신년(원숭이띠)","정사년(뱀띠)"],1,"79년생은 기미년 양띠!"],
+  ["79년생 대부분이 국민학교에 입학한 1986년, 서울에서 열린 대회는?",["86 아시안게임","88 서울올림픽","93 대전엑스포","2002 월드컵"],0,"입학하던 해에 86 아시안게임!"],
+  ["79년생이 아홉 살 때 본 88 서울올림픽의 마스코트는?",["꿈돌이","호돌이","수호랑","반다비"],1,"호돌이! 꿈돌이는 93 대전엑스포예요."],
+  ["79년생이 졸업한 학교의 당시 이름은?",["초등학교","국민학교","소학교","보통학교"],1,"1996년에 ‘초등학교’로 바뀌었죠."],
+  ["79년생이 본 수능(1998학년도)은 몇 점 만점이었을까?",["200점","340점","400점","500점"],2,"그 시절 수능은 400점 만점!"],
+  ["79년생 스무 살 무렵 터진 국가 경제위기는?",["오일쇼크","IMF 외환위기","글로벌 금융위기","닷컴 버블"],1,"1997년 IMF, 금 모으기 운동도 했죠."],
+  ["79년생 대학 시절 PC통신 서비스가 아닌 것은?",["천리안","하이텔","나우누리","카카오톡"],3,"카카오톡은 2010년에 나왔어요!"],
+  ["다음 중 79년생 동갑 스타가 아닌 사람은?",["이효리","강타","공유","유재석"],3,"유재석은 72년생이에요."],
+  ["다음 중 79년생이 아닌 신화 멤버는?",["에릭","김동완","신혜성","앤디"],3,"앤디는 81년생!"],
+  ["2027년은 무슨 해일까? (힌트: 79년생의 해)",["병오년","을사년","정미년","무신년"],2,"2027년은 정미년, 붉은 양의 해! 79년생 양띠의 해예요."]]}
+};
+const LIMIT=15000;
+const GATEHTML=document.querySelector(".gate").outerHTML;
+Object.entries(QZ).forEach(([g,cfg])=>{
+  const P=$("#p-"+g);
+  P.classList.add("gated","locked");
+  P.innerHTML=`${GATEHTML}<div class="gbody"><div class="qs"><p class="rule"><b>${cfg.title}</b> · ${cfg.lead}<br>문제당 <b>15초</b>. 정답 1개 <b>100점</b> + 빨리 맞힐수록 <b>스피드 보너스 최대 100점</b>. 동점이면 <b>총 소요시간이 짧은 사람</b>이 위! 1인 1회.</p>
+    <label class="l">플레이어</label><select class="psel qn"></select><input type="text" class="other qo" maxlength="10" placeholder="이름 입력" hidden>
+    <button class="btn pink qgo" style="width:100%;margin-top:12px">퀴즈 시작</button></div>
+    <div class="qp" hidden><div class="meta"><span class="qno"></span><span class="qwho"></span><span class="qsc"></span></div><div class="bar" style="margin-top:8px"><i class="qt" style="width:100%"></i></div><div class="qb"></div></div>
+    <h3 class="lbt">${cfg.title} 순위 <small class="sync"></small></h3><ol class="lb" id="lb-${g}"></ol></div>`;
+  const q=s=>P.querySelector(s);
+  q(".qn").innerHTML=popts;
+  q(".qn").addEventListener("change",()=>{q(".qo").hidden=q(".qn").value!=="__other"});
+  let i=0,sc=0,ok=0,t0=0,timer=0,used=0,who="",lock=false;
+  const show=()=>{
+    if(i>=cfg.Q.length)return end();
+    const [qq,o]=cfg.Q[i];lock=false;
+    q(".qno").textContent=`${i+1} / ${cfg.Q.length}`;q(".qsc").textContent=sc.toLocaleString()+"점";
+    q(".qb").innerHTML=`<p class="q">${qq}</p><div class="opts">${o.map((t,k)=>`<button class="opt" data-i="${k}">${t}</button>`).join("")}</div><p class="exp"></p>`;
+    P.querySelectorAll(".opt").forEach(b=>b.onclick=()=>ans(+b.dataset.i,b));
+    t0=performance.now();clearInterval(timer);
+    timer=setInterval(()=>{const left=Math.max(0,LIMIT-(performance.now()-t0));q(".qt").style.width=(left/LIMIT*100)+"%";if(left<=0)ans(-1,null)},100)};
+  const ans=(pick,btn)=>{
+    if(lock)return;lock=true;clearInterval(timer);
+    const u=Math.min(LIMIT,performance.now()-t0),a=cfg.Q[i][2];used+=u;
+    P.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.i===a)x.classList.add("ok")});
+    let m;if(pick===a){const p=100+Math.round((1-u/LIMIT)*100);sc+=p;ok++;m=`정답! +${p}점 (${(u/1000).toFixed(1)}초) `}else{if(btn)btn.classList.add("no");m=pick<0?"시간 초과! ":"아쉽! "}
+    q(".qsc").textContent=sc.toLocaleString()+"점";q(".exp").textContent=m+cfg.Q[i][3];
+    setTimeout(()=>{i++;show()},1700)};
+  const end=async()=>{
+    q(".qt").style.width="0%";
+    q(".qb").innerHTML=`<div class="res"><p style="margin:0;color:var(--mute)">${esc(who)}님 최종 점수</p><div class="big">${sc.toLocaleString()}점</div><p>정답 ${ok}/10 · 총 ${(used/1000).toFixed(1)}초 · 스피드 보너스 ${(sc-ok*100).toLocaleString()}점</p><p class="sv" style="color:var(--mute);font-size:14px">순위표에 기록 중…</p><button class="btn yel qnext">처음으로</button></div>`;
+    q(".qnext").onclick=()=>{q(".qp").hidden=true;q(".qs").hidden=false;q(".qn").value="";q(".qo").hidden=true};
+    const r=await submit(g,who,sc,`정답 ${ok}/10 · ${(used/1000).toFixed(1)}초`,Math.round(used));
+    const sv=q(".sv");if(sv)sv.textContent=r?`✅ 기록 완료! ${rankText(g,who)}`:"⚠️ 기록 실패";
+    save("done-"+g,who)};
+  q(".qgo").onclick=()=>{
+    const n=q(".qn").value==="__other"?q(".qo").value.trim().slice(0,10):q(".qn").value;
+    if(!n){toast("플레이어를 먼저 골라주세요");return}
+    if(played(g,n)){toast(n+"님은 이미 도전했어요 (1인 1회)");return}
+    who=n;i=0;sc=0;ok=0;used=0;q(".qwho").textContent=n;q(".qs").hidden=true;q(".qp").hidden=false;show()};
+});
+
+/* ===== 퍼팅 ===== */
+bindOther("#pName","#pOther");
+let pos=0,dir=1,run=false,raf=0,target=60,zw=10,pWho="",shots=[];
+const nd=$("#nd"),zone=$("#zone");
+const ptsOf=d=>d===0?1000:Math.max(0,600-d*6);
+const newWind=()=>{const w=rnd(11)-5;target=58+w*3;zone.style.left=(target-zw/2)+"%";zone.style.width=zw+"%";$("#wind").textContent=w===0?"바람 없음":(w>0?"맞바람 ":"뒷바람 ")+Math.abs(w)+"m/s"};
+const shotsRender=()=>{$("#shots").innerHTML=[0,1,2].map(k=>{const s=shots[k];return `<div>${k+1}구<b>${s?ptsOf(s.d)+"점":"-"}</b></div>`}).join("")};
+const loop=()=>{pos+=dir*1.7;if(pos>=100){pos=100;dir=-1}if(pos<=0){pos=0;dir=1}nd.style.left=`calc(${pos}% - 2px)`;raf=requestAnimationFrame(loop)};
+newWind();shotsRender();
+$("#pGo").onclick=()=>{
+  if(!run){
+    const n=pickName("#pName","#pOther");if(!n){toast("플레이어를 먼저 골라주세요");return}
+    if(pWho!==n){if(played("putt",n)){toast(n+"님은 이미 도전했어요 (1인 1회)");return}pWho=n;shots=[];shotsRender()}
+    $("#pName").disabled=true;$("#pOther").disabled=true;run=true;$("#pRes").textContent="";$("#pGo").textContent="멈춰!";
+    const b=$("#gBall");b.setAttribute("cx",150);b.setAttribute("cy",198);loop();return}
+  run=false;cancelAnimationFrame(raf);
+  const off=pos-target,d=Math.abs(off)<=1.2?0:Math.round(Math.abs(off)*9),pts=ptsOf(d);
+  const ty=d===0?60:Math.max(18,Math.min(214,60+(-off)*3.2)),tx=d===0?150:150+(rnd(2)?1:-1)*Math.min(60,Math.abs(off)*1.5);
+  const b=$("#gBall");let t=0;const anim=()=>{t+=.04;const e=1-Math.pow(1-Math.min(t,1),3);b.setAttribute("cx",150+(tx-150)*e);b.setAttribute("cy",198+(ty-198)*e);if(t<1)requestAnimationFrame(anim)};anim();
+  shots.push({d});shotsRender();
+  const msg=d===0?"땡그랑! 홀인! +1,000":(d<=30?"컨시드! ":off<0?"짧아요… ":"길어요! ")+d+"cm · +"+pts;
+  setTimeout(()=>{$("#pRes").textContent=msg},650);
+  if(shots.length>=3){
+    const s=shots.reduce((a,x)=>a+ptsOf(x.d),0),best=Math.min(...shots.map(x=>x.d)),who=pWho;
+    $("#pGo").disabled=true;
+    setTimeout(async()=>{$("#pRes").textContent=`${who}님 합계 ${s.toLocaleString()}점!`;
+      const ok=await submit("putt",who,s,`최근접 ${best===0?"홀인":best+"cm"}`,best);
+      if(ok)$("#pRes").textContent=`${who}님 합계 ${s.toLocaleString()}점 · ${rankText("putt",who)}`;
+      $("#pGo").disabled=false;$("#pGo").textContent="퍼팅!";$("#pName").disabled=false;$("#pOther").disabled=false;$("#pName").value="";$("#pOther").value="";$("#pOther").hidden=true;pWho="";shots=[];shotsRender()},1400);
+  }else $("#pGo").textContent=`퍼팅! (${shots.length+1}구)`;
+  newWind();
+};
+
+/* ===== 투표 ===== */
+let vstate={star:{voters:[],res:null},bdm:{voters:[],res:null},bdf:{voters:[],res:null}},genders={},vCur="star",vSel=[],vKey="";
+const VINFO={
+ star:{max:3,title:"⭐ 올해 양키즈를 빛낸 친구",rule:"올해 양키즈를 빛내준 친구 <b>3명</b>을 골라주세요 (나 자신 제외). 전체 득표수가 가장 많은 <b>TOP 3</b>를 공개해요. 1인 1회!"},
+ bdm:{max:1,g:"남",title:"🤵 오늘의 베스트 드레서 · 남자",rule:"오늘 가장 멋지게 입고 온 <b>남자 1명</b>을 골라주세요. 공개 때 <b>득표자 전원</b>과 득표수를 보여줘요. 1인 1회!"},
+ bdf:{max:1,g:"여",title:"👗 오늘의 베스트 드레서 · 여자",rule:"오늘 가장 멋지게 입고 온 <b>여자 1명</b>을 골라주세요. 공개 때 <b>득표자 전원</b>과 득표수를 보여줘요. 1인 1회!"}};
+bindOther("#vName","#vOther");
+const candList=()=>{const I=VINFO[vCur];if(!I.g)return {list:ALL,fallback:false};const L=ALL.filter(n=>genders[n]===I.g);return L.length?{list:L,fallback:false}:{list:ALL,fallback:true}};
+const renderVote=()=>{
+  $$("#vseg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===vCur));
+  const I=VINFO[vCur],S=vstate[vCur]||{voters:[],res:null},me=pickName("#vName","#vOther");
+  $("#vRule").innerHTML=I.rule;
+  const key=vCur+"|"+me+"|"+Object.keys(genders).length+"|"+S.voters.includes(me);
+  if(key!==vKey){vKey=key;vSel=[];
+    if(!me){$("#cands").innerHTML='<p style="margin:0;color:var(--mute);font-size:14px">먼저 내 이름을 골라주세요.</p>'}
+    else if(S.voters.includes(me)){$("#cands").innerHTML=`<p style="margin:0;font-weight:700;color:var(--yel)">🔒 ${esc(me)}님은 이미 투표했어요. 결과 공개를 기다려 주세요!</p>`}
+    else{const {list,fallback}=candList();
+      const groups=GROUPS.map(([g,ns])=>[g,ns.filter(n=>list.includes(n)&&n!==me)]).filter(x=>x[1].length);
+      $("#cands").innerHTML=(fallback?'<p style="margin:0;color:var(--mute);font-size:13px;width:100%">⚠️ 아직 성별이 입력되지 않아 전체 명단을 보여드려요.</p>':"")+groups.map(([g,ns])=>`<h4>${g}</h4>${ns.map(n=>`<button data-n="${esc(n)}">${esc(n)}</button>`).join("")}`).join("");
+      $$("#cands button").forEach(b=>b.onclick=()=>{const n=b.dataset.n;
+        if(vSel.includes(n))vSel=vSel.filter(x=>x!==n);
+        else{if(I.max===1)vSel=[n];else if(vSel.length>=I.max){toast(`${I.max}명까지 고를 수 있어요`);return}else vSel.push(n)}
+        $$("#cands button").forEach(x=>x.classList.toggle("sel",vSel.includes(x.dataset.n)));updBtn()})}}
+  const updBtn=()=>{const done=S.voters.includes(me);$("#vGo").disabled=!me||done||vSel.length!==I.max;$("#vGo").textContent=I.max>1?`🗳️ 투표하기 (${vSel.length}/${I.max})`:"🗳️ 투표하기"};
+  updBtn();window._upd=updBtn;
+  $("#vStat").textContent=`현재 ${S.voters.length}명 투표 완료${S.res?" · 📢 결과 공개 중":" · 🔒 결과는 진행자가 공개해요"}`;
+  if(!S.res){$("#vRes").innerHTML="";return}
+  const R=S.res;
+  if(!R.length){$("#vRes").innerHTML='<p style="color:var(--mute)">아직 표가 없어요</p>';return}
+  if(vCur==="star"){const cut=R.length>=3?R[2].c:0,top=R.filter(r=>r.c>=cut);
+    const md=r=>{const rank=R.filter(x=>x.c>r.c).length;return ["🥇","🥈","🥉"][rank]||"🏅"};
+    $("#vRes").innerHTML=`<h3 style="font-size:22px;margin:16px 0 6px;text-align:center">${I.title} TOP 3</h3>`+top.map((r,k)=>`<div class="win" style="animation-delay:${k*.2}s"><i>${md(r)}</i><b>${esc(r.n)}</b><small>${r.c}표</small></div>`).join("")+(top.length>3?'<p style="font-size:13px;color:var(--mute);text-align:center">공동 득표로 3명보다 많이 선정됐어요</p>':"")}
+  else{const best=R[0].c;
+    $("#vRes").innerHTML=`<h3 style="font-size:22px;margin:16px 0 6px;text-align:center">${I.title}</h3>`+R.filter(r=>r.c===best).map((r,k)=>`<div class="win" style="animation-delay:${k*.2}s"><i>👑</i><b>${esc(r.n)}</b><small>${r.c}표</small></div>`).join("")+`<h3 class="lbt" style="margin-top:14px">득표 현황</h3><ol class="lb">${R.map(r=>`<li class="${r.c===best?"top":""}"><span>${esc(r.n)}</span><b>${r.c}표</b></li>`).join("")}</ol>`}
+};
+$$("#vseg button").forEach(b=>b.onclick=()=>{vCur=b.dataset.v;vKey="";renderVote()});
+$("#vName").addEventListener("change",()=>{vKey="";renderVote()});
+$("#vOther").addEventListener("input",()=>{vKey="";renderVote()});
+$("#vGo").onclick=async()=>{const me=pickName("#vName","#vOther"),I=VINFO[vCur];
+  if(!me||vSel.length!==I.max)return;$("#vGo").disabled=true;$("#vGo").textContent="보내는 중…";
+  const r=await store.post({a:"vote",v:vCur,voter:me,picks:vSel,pin:preview?$("#pin").value:""}).catch(()=>({ok:false}));
+  if(r.ok)toast("투표 완료! 결과 공개를 기다려 주세요 🗳️");else toast(r.err==="closed"?"투표는 12월 18일 오후 7:30에 열려요":r.err==="dup"?"이미 투표했어요 (1인 1회)":r.err==="gender"?"성별이 맞지 않는 후보가 있어요":"투표 실패! 다시 눌러주세요");
+  vKey="";await refresh()};
+const vpub=on=>async()=>{const pin=$("#pin").value;if(!pin){toast("맨 아래 진행자 메뉴에 PIN을 먼저 입력해 주세요");return}
+  const r=await store.post({a:"publish",pin,v:vCur,on}).catch(()=>({ok:false}));
+  toast(r.ok?(on?"📢 결과를 모두에게 공개했어요":"공개를 취소했어요"):r.err==="pin"?"진행자 PIN이 맞지 않아요":"실패");refresh()};
+$("#vPub").onclick=e=>confirm2(e.target,"📢 결과 공개 (진행자)",vpub(true));
+const gpub=on=>async()=>{const pin=$("#pin").value;if(!pin){toast("맨 아래 진행자 메뉴에 PIN을 먼저 입력해 주세요");return}
+  const r=await store.post({a:"publish",pin,v:rankG,on}).catch(()=>({ok:false}));
+  toast(r.ok?(on?`📢 ${RG[rankG]} 순위를 공개했어요`:"공개를 취소했어요"):r.err==="pin"?"진행자 PIN이 맞지 않아요":"실패");refresh()};
+$("#gPub").onclick=e=>confirm2(e.target,"📢 순위 공개 (진행자)",gpub(true));
+$("#gHide").onclick=gpub(false);
+$("#vHide").onclick=vpub(false);
+
+/* ===== 진행자: 초기화 ===== */
+const LBL={q90:"90s 퀴즈 삭제",q79:"79 퀴즈 삭제",putt:"퍼팅 기록 삭제",star:"빛낸 친구 투표 삭제",bd:"베스트 드레서 투표 삭제"};
+$$("[data-reset]").forEach(b=>b.onclick=()=>confirm2(b,LBL[b.dataset.reset],async()=>{
+  const r=await store.post({a:"reset",pin:$("#pin").value,game:b.dataset.reset}).catch(()=>({ok:false}));
+  toast(r.ok?"기록을 지웠어요":r.err==="pin"?"진행자 PIN이 맞지 않아요":"삭제 실패");refresh()}));
+
+const PUBS=[["q90","📼 90s 퀴즈 순위"],["q79","🐑 79 퀴즈 순위"],["putt","⛳ 퍼팅 순위"],["all","🏆 종합 MVP 순위"],["star","⭐ 빛낸 친구 TOP 3"],["bdm","🤵 베스트 드레서 남"],["bdf","👗 베스트 드레서 여"]];
+const pcount=k=>VOTES.includes(k)?((vstate[k]||{}).voters||[]).length:cnt(k);
+const renderPubPanel=()=>{const el=$("#pubPanel");if(!el)return;
+  el.innerHTML=PUBS.map(([k,l])=>`<li><span><b>${l}</b><small>${pubs[k]?"✅ 공개 중":"🔒 비공개"} · ${pcount(k)}명 참여</small></span><button class="btn pink" data-pk="${k}" data-on="1"${pubs[k]?" disabled":""}>공개</button><button class="btn" data-pk="${k}" data-on="0"${pubs[k]?"":" disabled"}>취소</button></li>`).join("");
+  $$("#pubPanel button").forEach(b=>b.onclick=async()=>{const pin=$("#pin").value;if(!pin){toast("PIN을 먼저 입력해 주세요");return}
+    const k=b.dataset.pk,on=b.dataset.on==="1";b.disabled=true;
+    const r=await store.post({a:"publish",pin,v:k,on}).catch(()=>({ok:false}));
+    const lab=PUBS.find(x=>x[0]===k)[1];
+    toast(r.ok?(on?`📢 ${lab} 공개!`:`${lab} 공개 취소`):r.err==="pin"?"진행자 PIN이 맞지 않아요":"실패");refresh()})};
+$("#preview").onclick=async()=>{const pin=$("#pin").value;if(!pin){toast("PIN을 먼저 입력해 주세요");return}
+  const r=await store.post({a:"check",pin}).catch(()=>({ok:false}));
+  if(!r.ok){toast("진행자 PIN이 맞지 않아요");return}
+  preview=true;gateTick();toast("🔓 이 폰에서만 미리 열렸어요 (테스트 기록은 나중에 삭제하세요)")};
+gateTick();
+refresh();
+setInterval(()=>{if(!document.hidden&&!run)refresh()},10000);
+}
+</script>
+</body>
+</html>
