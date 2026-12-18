@@ -200,11 +200,11 @@ select,input[type=text],input[type=password]{width:100%;font:16px "Noto Sans KR"
   <div class="pane card on" id="p-luck">
     <div class="two">
       <div><label class="l" for="lName">내 이름</label><select id="lName" class="psel"></select></div>
-      <div><label class="l" for="lYear">태어난 해</label><select id="lYear"><option value="1978">78년생 말띠</option><option value="1979" selected>79년생 양띠</option><option value="1980">80년생 원숭이띠</option></select></div>
+      <div><label class="l" for="lYear">태어난 해</label><select id="lYear"><option value="1978">78년생 말띠</option><option value="1979" selected>79년생 양띠</option><option value="1980">80년생 양띠</option></select></div>
     </div>
     <input type="text" id="lOther" class="other" maxlength="10" placeholder="이름 입력" hidden>
     <button class="btn pink" id="lGo" style="width:100%;margin-top:12px">🔮 2027년 운세 열기</button>
-    <p style="margin:8px 0 0;font-size:13px;color:var(--mute)">78년생 말띠 · 79년생 양띠 · 80년생 원숭이띠</p>
+    <p style="margin:8px 0 0;font-size:13px;color:var(--mute)">78년생 말띠 · 79년생 양띠 · 80년생 양띠</p>
     <div class="res" id="luckOut"></div>
   </div>
 
@@ -428,10 +428,10 @@ const WORD=["욕심내지 말고 꾸준히!","웃는 얼굴에 복이 온다","�
 bindOther("#lName","#lOther");
 $("#lGo").onclick=()=>{const n=pickName("#lName","#lOther"),y=+$("#lYear").value;
   if(!n){toast("이름을 골라주세요");return}if(!y){toast("태어난 해를 골라주세요");return}
-  const z=ZOD[y%12],h=hs(n+y),st=3+h%3;
+  const z=y===1980?"양":ZOD[y%12],h=hs(n+y),st=3+h%3;
   $("#luckOut").innerHTML=`<div style="font-size:52px;margin-top:6px">${ZE[z]}</div><p style="margin:0;color:var(--mute)">${y}년생 ${z}띠</p><div class="big">${esc(n)}님의 2027년</div><div class="stars">${"★".repeat(st)}${"☆".repeat(5-st)}</div>
   <p style="font-weight:700;margin:8px 0 0">“${TOTAL[h%TOTAL.length]}”</p><p style="margin:6px 0 0;color:var(--mute);font-size:15px">${ZTXT[z]}</p>
-  ${z==="양"?`<div class="yang">🐑 ${y===1979?"79년생 동기 여러분! ":""}2027년 정미년(붉은 양의 해)은 ‘내 해’! 올해의 주인공은 바로 나!</div>`:""}
+  ${z==="양"?`<div class="yang">🐑 ${y===1979||y===1980?"79·80 양띠 동기 여러분! ":""}2027년 정미년(붉은 양의 해)은 ‘내 해’! 올해의 주인공은 바로 나!</div>`:""}
   <ul class="flist"><li><b>재물운</b><span>${MONEY[(h>>>3)%MONEY.length]}</span></li><li><b>직장·사업</b><span>${WORK[(h>>>5)%WORK.length]}</span></li><li><b>건강운</b><span>${HEALTH[(h>>>7)%HEALTH.length]}</span></li><li><b>가정·인연</b><span>${LOVE[(h>>>9)%LOVE.length]}</span></li></ul>
   <div class="fgrid"><div><small>행운의 숫자</small><b>${1+(h>>>11)%9}, ${10+(h>>>13)%35}</b></div><div><small>행운의 색</small><b>${COLOR[(h>>>15)%COLOR.length]}</b></div><div><small>행운의 달</small><b>${MONTH[(h>>>17)%MONTH.length]}</b></div></div>
   <p style="margin:12px 0 0;font-weight:700;color:var(--cyan)">💬 ${WORD[(h>>>19)%WORD.length]}</p>`};
