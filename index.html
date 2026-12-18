@@ -159,7 +159,7 @@ select,input[type=text],input[type=password]{width:100%;font:16px "Noto Sans KR"
 .lb{list-style:none;margin:10px 0 0;padding:0;counter-reset:r}
 .lb li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 6px;border-bottom:1px dashed var(--line);counter-increment:r}
 .lb li::before{content:counter(r);font:16px "Black Han Sans";color:var(--yel);width:24px;flex:none}
-.lb li span{flex:1;font-weight:700}
+.lb li{flex-wrap:wrap}.lb li span{flex:1;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lb li small{order:3;width:100%;padding-left:34px}
 .lb li small{color:var(--mute);font-size:13px;white-space:nowrap}
 .lb li b{white-space:nowrap;font-variant-numeric:tabular-nums}
 .lb li.top{background:rgba(255,225,77,.13);border-radius:12px}
@@ -310,7 +310,7 @@ select,input[type=text],input[type=password]{width:100%;font:16px "Noto Sans KR"
 
 <script>
 /* ★ 구글 시트 저장소 주소: Apps Script 웹 앱 URL을 따옴표 안에 붙여넣으세요 ★ */
-const API="";
+const API="https://script.google.com/macros/s/AKfycbyjQbdhEtO7Nr0u8GJWBpP0_iYQQkEFq70EYQxewQYP1xQ56Aq2i8_p-GT5gYnR58k/exec";
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -610,8 +610,16 @@ $("#preview").onclick=async()=>{const pin=$("#pin").value;if(!pin){toast("PIN을
   const r=await store.post({a:"check",pin}).catch(()=>({ok:false}));
   if(!r.ok){toast("진행자 PIN이 맞지 않아요");return}
   preview=true;gateTick();toast("🔓 이 폰에서만 미리 열렸어요 (테스트 기록은 나중에 삭제하세요)")};
+const migrate=async()=>{
+  if(!REMOTE||load("migrated",false))return;
+  const B=load("boards",null),V=load("votes",null);let n=0,fail=false;
+  const send=async d=>{try{const r=await fetch(API,{method:"POST",body:JSON.stringify(d)}).then(x=>x.json());if(r.ok)n++}catch(e){fail=true}};
+  if(B)for(const g of GAMES)for(const r of B[g]||[])await send({a:"score",game:g,name:r.n,score:r.s,detail:r.d,time:r.t||0});
+  if(V)for(const v of VOTES)for(const [voter,picks] of Object.entries(V[v]||{}))await send({a:"vote",v,voter,picks});
+  if(!fail)save("migrated",true);
+  if(n)toast(`이 폰에 있던 기존 기록 ${n}건을 순위표로 옮겼어요!`)};
 gateTick();
-refresh();
+migrate().then(refresh);
 setInterval(()=>{if(!document.hidden&&!run)refresh()},10000);
 }
 </script>
